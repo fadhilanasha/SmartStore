@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SmartStore</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <section id="login-view">
+    <form id="login-form" class="login-box">
+      <h1>SmartStore</h1>
+      <p>Sign in to manage sales and stock.</p>
+      <label>Username <input id="username" required autofocus></label>
+      <label>Password <input id="password" type="password" required></label>
+      <button class="btn" type="submit">Sign in</button>
+      <small>Admin: admin / admin123 &nbsp; Cashier: kasir / kasir123</small>
+      <div id="login-error" class="error"></div>
+    </form>
+  </section>
+
+  <div id="app-view" hidden>
+    <aside>
+      <h2>SmartStore</h2>
+      <nav id="nav"></nav>
+      <div class="user"><span id="user-label"></span><button class="link" id="logout">Sign out</button></div>
+    </aside>
+    <main>
+      <header><h1 id="page-title"></h1><div id="page-actions"></div></header>
+      <div id="content"></div>
+    </main>
+  </div>
+
+  <dialog id="dlg"><form id="dlg-form" method="dialog"></form></dialog>
+  <div id="toast" role="status"></div>
+  <script src="script.js"></script>
+</body>
+</html>
