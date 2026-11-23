@@ -73,10 +73,28 @@ def index():
 @app.post("/api/login")
 def login():
     d = request.get_json(force=True)
-    u = USERS.get(d.get("username"))
-    if not u or u["password"] != d.get("password"):
+    username = (d.get("username") or "").strip()
+    password = d.get("password") or ""
+    u = USERS.get(username) or next((x for x in load("users") if x["username"] == username), None)
+    if not u or u["password"] != password:
         return err("Wrong username or password", 401)
-    return jsonify({"username": d["username"], "role": u["role"]})
+    return jsonify({"username": username, "role": u["role"]})
+
+
+@app.post("/api/register")
+def register():
+    d = request.get_json(force=True)
+    username = (d.get("username") or "").strip()
+    password = d.get("password") or ""
+    if not username or not password:
+        return err("Username and password are required")
+    users = load("users")
+    if username in USERS or any(x["username"] == username for x in users):
+        return err("Username already exists")
+    new_user = {"id": next_id(users), "username": username, "password": password, "role": "cashier"}
+    users.append(new_user)
+    save("users", users)
+    return jsonify({"username": username, "role": "cashier"}), 201
 
 
 # ---------- Generic CRUD: products & customers ----------
