@@ -1,0 +1,9 @@
+services:
+  smartstore:
+    build: .
+    container_name: smartstore
+    ports:
+      - "80:5000"
+    volumes:
+      - ./backend:/app/backend
+    restart: unless-stopped
