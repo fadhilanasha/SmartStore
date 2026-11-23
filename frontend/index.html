@@ -14,8 +14,18 @@
       <label>Username <input id="username" required autofocus></label>
       <label>Password <input id="password" type="password" required></label>
       <button class="btn" type="submit">Sign in</button>
+      <button type="button" class="auth-toggle" id="to-register">Register new cashier account</button>
       <small>Admin: admin / admin123 &nbsp; Cashier: kasir / kasir123</small>
       <div id="login-error" class="error"></div>
+    </form>
+    <form id="register-form" class="login-box" hidden>
+      <h1>Register Cashier</h1>
+      <p>Create a new cashier account for SmartStore.</p>
+      <label>Username <input id="reg-username" required></label>
+      <label>Password <input id="reg-password" type="password" required></label>
+      <button class="btn" type="submit">Register</button>
+      <button type="button" class="auth-toggle" id="to-login">Already have an account? Sign in</button>
+      <div id="register-error" class="error"></div>
     </form>
   </section>
 

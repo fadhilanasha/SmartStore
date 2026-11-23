@@ -182,6 +182,25 @@ function showApp() {
   document.querySelectorAll("#nav button").forEach(b => b.onclick = () => { page = b.dataset.page; render(); });
   page = "dashboard"; render();
 }
+$("to-register").onclick = () => {
+  $("login-form").hidden = true; $("register-form").hidden = false;
+  $("login-error").textContent = ""; $("register-error").textContent = "";
+};
+$("to-login").onclick = () => {
+  $("register-form").hidden = true; $("login-form").hidden = false;
+  $("login-error").textContent = ""; $("register-error").textContent = "";
+};
+$("register-form").onsubmit = async e => {
+  e.preventDefault();
+  try {
+    const res = await api("/register", "POST", { username: $("reg-username").value, password: $("reg-password").value });
+    $("register-error").textContent = "";
+    $("register-form").reset();
+    $("register-form").hidden = true; $("login-form").hidden = false;
+    $("username").value = res.username;
+    toast("Cashier account registered! Please sign in.");
+  } catch (err) { $("register-error").textContent = err.message; }
+};
 $("login-form").onsubmit = async e => {
   e.preventDefault();
   try {

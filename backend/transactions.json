@@ -1,1 +1,7 @@
-[]
+[
+  {"id": 1, "customer_id": 1, "date": "2026-11-18", "total": 7800000},
+  {"id": 2, "customer_id": 2, "date": "2026-11-19", "total": 2450000},
+  {"id": 3, "customer_id": 3, "date": "2026-11-20", "total": 2775000},
+  {"id": 4, "customer_id": 4, "date": "2026-11-21", "total": 1380000},
+  {"id": 5, "customer_id": 5, "date": "2026-11-22", "total": 450000}
+]

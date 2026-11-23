@@ -1,4 +1,8 @@
 [
   {"id": 1, "name": "Budi Santoso", "phone": "081234567890", "address": "Bandung"},
-  {"id": 2, "name": "Siti Aminah", "phone": "082198765432", "address": "Jakarta"}
+  {"id": 2, "name": "Siti Aminah", "phone": "082198765432", "address": "Jakarta"},
+  {"id": 3, "name": "Andi Wijaya", "phone": "081355667788", "address": "Surabaya"},
+  {"id": 4, "name": "Dewi Lestari", "phone": "085611223344", "address": "Yogyakarta"},
+  {"id": 5, "name": "Rizky Pratama", "phone": "087899001122", "address": "Semarang"},
+  {"id": 6, "name": "Nadia Putri", "phone": "089644556677", "address": "Bandung"}
 ]

@@ -1,5 +1,10 @@
 [
   {"id": 1, "name": "Laptop", "price": 7500000, "stock": 10, "category": "Electronics"},
-  {"id": 2, "name": "Mouse Wireless", "price": 150000, "stock": 40, "category": "Accessories"},
-  {"id": 3, "name": "Keyboard", "price": 350000, "stock": 4, "category": "Accessories"}
+  {"id": 2, "name": "Mouse Wireless", "price": 150000, "stock": 35, "category": "Accessories"},
+  {"id": 3, "name": "Keyboard", "price": 350000, "stock": 4, "category": "Accessories"},
+  {"id": 4, "name": "Monitor 24 Inch", "price": 2100000, "stock": 7, "category": "Electronics"},
+  {"id": 5, "name": "USB-C Hub", "price": 275000, "stock": 3, "category": "Accessories"},
+  {"id": 6, "name": "Headset Gaming", "price": 480000, "stock": 12, "category": "Audio"},
+  {"id": 7, "name": "SSD NVMe 1TB", "price": 1250000, "stock": 8, "category": "Storage"},
+  {"id": 8, "name": "Webcam HD", "price": 420000, "stock": 15, "category": "Accessories"}
 ]
